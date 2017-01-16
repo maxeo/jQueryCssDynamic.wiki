@@ -48,6 +48,6 @@ $('.myClass').cssDynamic({
 //or
 
 $('.myClass').cssDynamic('color','#DDD')
-/* `add` like action and `cssDynamic` like id of stylesheet are parameters */
+/* `add` like action and `cssDynamic` like id of stylesheet are default parameters */
 
 ````
