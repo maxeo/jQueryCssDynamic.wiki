@@ -59,11 +59,17 @@ With this action you can create new stylesheet and it will put in the end of bod
 **Exemple:**
 ````javascript
 $('.myClass').cssDynamic('color','#DDD','new', 'newIdStylesheet')
-/* `cssDynamic` is default parameter */
+/* `cssDynamic` is default id parameter */
 ````
 ##Remove
 It's easy to remove "cssDynamic" with this syntax:
 ````javascript
 $().cssDynamic('remove', 'idStylesheetToRemove')
-/* `cssDynamic` is default parameter */
+/* `cssDynamic` is default id parameter */
 ````
+##Rename
+You can also rename a stylesheet id with andother one
+````javascript
+$().cssDynamic('rename', 'oldIdStylesheet','newIdStylesheet')
+````
+##Renew
