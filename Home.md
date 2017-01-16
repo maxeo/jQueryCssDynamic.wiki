@@ -26,11 +26,11 @@ $(element).cssDynamic({
 })
 ````
 Next parameter is the action that you're going to do (default is `add`). The actions can be:
-* add
-* new
-* remove
-* rename
-* renew
+* [add](#add)
+* [new](#new)
+* [remove](#remove)
+* [rename](#rename)
+* [renew](#renew)
 
 ## Add
 You can add a new roule to an existing stylesheet (you can use the follow parameter to select it).
