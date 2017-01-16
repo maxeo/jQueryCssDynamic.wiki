@@ -47,6 +47,7 @@ $('.myClass').cssDynamic({
 
 //or
 
-$('.myClass').cssDynamic('color','#DDD') // `add` like action and `cssDynamic` like id of stylesheet are parameters
+$('.myClass').cssDynamic('color','#DDD')
+/* `add` like action and `cssDynamic` like id of stylesheet are parameters */
 
 ````
