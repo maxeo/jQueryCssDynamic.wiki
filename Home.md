@@ -25,7 +25,7 @@ $(element).cssDynamic({
    property1:value1
 })
 ````
-Next parameter is the action that you're going to do (default is `add`). The actions can be:
+The below parameter represents the actions that may perform (default is `add`). The actions can be:
 * [add](#add)
 * [new](#new)
 * [remove](#remove)
@@ -33,8 +33,8 @@ Next parameter is the action that you're going to do (default is `add`). The act
 * [renew](#renew)
 
 ## Add
-You can add a new roule to an existing stylesheet (you can use the follow parameter to select it).
-If it doesn't exist it create it
+You can add a new rule to an existing stylesheet (you can use the follow parameter to select it).
+If it doesn't exist it create the stylesheet
 
 **Exemple:**
 ````javascript
@@ -54,7 +54,7 @@ $('.myClass').cssDynamic('color','#DDD')
 
 ````
 ## New
-With this action you can create new stylesheet and it will put in the end of body
+With this action you can create new stylesheet and it will be placed in the end of body
 
 **Exemple:**
 ````javascript
@@ -68,8 +68,9 @@ $().cssDynamic('remove', 'idStylesheetToRemove')
 /* `cssDynamic` is default id parameter */
 ````
 ##Rename
-You can also rename a stylesheet id with andother one
+You can also rename a stylesheet id with another one
 ````javascript
 $().cssDynamic('rename', 'oldIdStylesheet','newIdStylesheet')
 ````
 ##Renew
+This action deletes an old stylesheet (by id) and it replace the old stylesheet with the newest
