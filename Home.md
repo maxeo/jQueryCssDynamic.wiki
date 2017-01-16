@@ -10,7 +10,7 @@ $(element).css(property,value)
 //jQuery dynamic
 $(element).cssDynamic(property,value)
 ````
-You can also pass an object like new standard of jQuery
+You can also pass an object like new standard of jQuery 3
 
 **Syntax:**
 ````javascript
