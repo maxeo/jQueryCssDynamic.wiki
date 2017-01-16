@@ -74,3 +74,8 @@ $().cssDynamic('rename', 'oldIdStylesheet','newIdStylesheet')
 ````
 ##Renew
 This action deletes an old stylesheet (by id) and it replace the old stylesheet with the newest
+
+**Exemple:**
+````javascript
+$('.myClass').cssDynamic('color','#DDD','renew', 'idStylesheet')
+````
