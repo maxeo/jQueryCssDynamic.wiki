@@ -34,7 +34,8 @@ Next parameter is the action that you're going to do (default is `add`). The act
 
 ## Add
 You can add a new roule to an existing stylesheet (you can use the follow parameter to select it).
-If it doesn't exist create it
+If it doesn't exist it create it
+
 **Exemple:**
 ````javascript
 $('.myClass').cssDynamic('color','#DDD','add', 'idStylesheet')
@@ -52,4 +53,12 @@ $('.myClass').cssDynamic('color','#DDD')
 /* `add` like action and `cssDynamic` like id of stylesheet are default parameters */
 
 ````
+## New
+With this action you can create new stylesheet and it will put in the end of body
 
+**Exemple:**
+````javascript
+$('.myClass').cssDynamic('color','#DDD','new', 'newIdStylesheet')
+/* `cssDynamic` is default parameter */
+````
+##Remove
