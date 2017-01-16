@@ -62,3 +62,8 @@ $('.myClass').cssDynamic('color','#DDD','new', 'newIdStylesheet')
 /* `cssDynamic` is default parameter */
 ````
 ##Remove
+It's easy to remove "cssDynamic" with this syntax:
+````javascript
+$().cssDynamic('remove', 'idStylesheetToRemove')
+/* `cssDynamic` is default parameter */
+````
